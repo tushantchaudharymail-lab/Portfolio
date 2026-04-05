@@ -1,51 +1,89 @@
 # Tushant Chaudhary — Portfolio
 
-Dark editorial-style portfolio built with React + Vite.
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react&logoColor=white&style=flat-square)
+![Vite](https://img.shields.io/badge/Vite-5-646CFF?logo=vite&logoColor=white&style=flat-square)
+![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)
 
-## Quick Start
+Dark editorial-style personal portfolio. Built with React + Vite. Zero UI libraries — everything is hand-coded.
+
+**Live:** [tushantchaudharymail-lab.github.io/Portfolio](https://tushantchaudharymail-lab.github.io/Portfolio) *(deploy to activate)*
+
+---
+
+## Stack
+
+| Layer | Tech |
+|---|---|
+| Framework | React 18 |
+| Build tool | Vite 5 |
+| Fonts | Instrument Serif · DM Sans · JetBrains Mono |
+| Animations | Intersection Observer API |
+| Dependencies | Only React — nothing else |
+
+---
+
+## Local Setup
 
 ```bash
+git clone https://github.com/tushantchaudharymail-lab/Portfolio.git
+cd Portfolio
 npm install
 npm run dev
 ```
 
 Opens at [http://localhost:5173](http://localhost:5173)
 
-## Build & Deploy
+---
 
+## Deploy
+
+### Vercel (Recommended — Free, ~60 sec)
+1. Go to [vercel.com](https://vercel.com) → New Project → Import this repo
+2. Vite is auto-detected — click Deploy
+3. Get a `*.vercel.app` URL instantly
+
+### Netlify
+1. Go to [netlify.com](https://netlify.com) → New Site from Git
+2. Build command: `npm run build` | Publish directory: `dist`
+
+### GitHub Pages
 ```bash
 npm run build
+# Push dist/ to gh-pages branch, then enable Pages in repo Settings
 ```
 
-Output goes to `dist/` folder.
-
-### Deploy to Vercel (Recommended — Free)
-1. Push to GitHub
-2. Go to [vercel.com](https://vercel.com) → New Project → Import repo
-3. It auto-detects Vite — just click Deploy
-4. Get a free `*.vercel.app` URL instantly
-
-### Deploy to Netlify (Also Free)
-1. Push to GitHub
-2. Go to [netlify.com](https://netlify.com) → New Site from Git
-3. Build command: `npm run build` | Publish directory: `dist`
-
-### Deploy to GitHub Pages
-1. Run `npm run build`
-2. Push the `dist/` folder to a `gh-pages` branch
-3. Enable Pages in repo Settings → Pages → Source: `gh-pages`
+---
 
 ## Customization
 
-All content lives in `src/App.jsx` — edit the data arrays at the top:
-- `EXP` — work experience
-- `PROJ` — project case studies
-- `AI_P` — AI Lab projects
-- `TOOLKIT` — skills grid
-- Contact info — search for `tushant4902@gmail.com`
+All content is in `src/App.jsx`. Edit the data arrays at the top:
 
-## Tech Stack
-- React 18 + Vite 5
-- Instrument Serif + DM Sans + JetBrains Mono (Google Fonts)
-- Scroll-reveal animations (Intersection Observer)
-- Zero dependencies beyond React
+| Array | What it controls |
+|---|---|
+| `EXP` | Work experience timeline |
+| `PROJ` | Product case studies |
+| `AI_P` | AI Lab projects |
+| `TOOLKIT` | Skills grid |
+
+Contact info — search `tushant4902@gmail.com` in `App.jsx`.
+
+---
+
+## Project Structure
+
+```
+Portfolio/
+├── index.html          # Entry point, meta tags, fonts
+├── vite.config.js      # Vite config
+├── package.json
+├── src/
+│   ├── App.jsx         # All sections + data arrays
+│   └── main.jsx        # React root mount
+└── public/             # Static assets
+```
+
+---
+
+## License
+
+MIT — use freely, attribution appreciated.
