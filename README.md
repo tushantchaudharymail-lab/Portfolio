@@ -6,7 +6,6 @@
 
 Dark editorial-style personal portfolio. Built with React + Vite. Zero UI libraries — everything is hand-coded.
 
-**Live:** [tushantchaudharymail-lab.github.io/Portfolio](https://tushantchaudharymail-lab.github.io/Portfolio) *(deploy to activate)*
 
 ---
 
@@ -22,35 +21,12 @@ Dark editorial-style personal portfolio. Built with React + Vite. Zero UI librar
 
 ---
 
-## Local Setup
-
-```bash
-git clone https://github.com/tushantchaudharymail-lab/Portfolio.git
-cd Portfolio
-npm install
-npm run dev
-```
-
-Opens at [http://localhost:5173](http://localhost:5173)
-
----
-
 ## Deploy
 
 ### Vercel (Recommended — Free, ~60 sec)
 1. Go to [vercel.com](https://vercel.com) → New Project → Import this repo
 2. Vite is auto-detected — click Deploy
 3. Get a `*.vercel.app` URL instantly
-
-### Netlify
-1. Go to [netlify.com](https://netlify.com) → New Site from Git
-2. Build command: `npm run build` | Publish directory: `dist`
-
-### GitHub Pages
-```bash
-npm run build
-# Push dist/ to gh-pages branch, then enable Pages in repo Settings
-```
 
 ---
 
