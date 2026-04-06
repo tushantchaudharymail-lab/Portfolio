@@ -181,10 +181,13 @@ export default function App() {
           .exp-row { grid-template-columns: 1fr !important; gap: 10px !important; }
           .edu-bar { flex-direction: column !important; align-items: flex-start !important; gap: 14px !important; }
           .edu-divider { display: none !important; }
-          .hero-stats { gap: 24px !important; }
+          .hero-stats { gap: 20px !important; margin-top: 28px !important; }
           .contact-links { flex-direction: column !important; align-items: stretch !important; }
           .contact-links a { text-align: center !important; }
           .footer-row { flex-direction: column !important; align-items: flex-start !important; gap: 12px !important; }
+          #hero { padding-top: 72px !important; padding-bottom: 24px !important; min-height: auto !important; }
+          #about, #experience, #projects, #contact { padding-top: 36px !important; padding-bottom: 36px !important; }
+          #ai-lab { padding-top: 36px !important; padding-bottom: 36px !important; }
         }
       `}</style>
       <nav style={{
@@ -212,7 +215,7 @@ export default function App() {
       </nav>
 
       {/* ─── HERO ─── */}
-      <section id="hero" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '90px clamp(16px,3vw,48px) 50px', position: 'relative', overflow: 'hidden' }}>
+      <section id="hero" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '80px clamp(16px,3vw,48px) 36px', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', top: 0, right: 0, width: '45%', height: '100%', backgroundImage: `radial-gradient(circle at 1px 1px,${c.brd} 1px,transparent 0)`, backgroundSize: '36px 36px', opacity: .3 }} />
         <div style={{ position: 'absolute', top: '15%', right: '8%', width: 300, height: 300, borderRadius: '50%', background: 'radial-gradient(circle,rgba(212,168,83,.07) 0%,transparent 70%)', filter: 'blur(50px)' }} />
         <div style={{ position: 'relative', zIndex: 1, maxWidth: 840 }}>
@@ -230,7 +233,7 @@ export default function App() {
             <span onClick={() => scrollTo('contact')} style={{ padding: '12px 24px', border: `1px solid ${c.brd}`, color: c.text, fontWeight: 500, fontSize: 13, borderRadius: 6, cursor: 'pointer' }}>Get in Touch</span>
           </div>
         </div>
-        <div className="hero-stats" style={{ display: 'flex', gap: 'clamp(24px,4vw,48px)', marginTop: 60, paddingTop: 24, borderTop: `1px solid ${c.brd}`, position: 'relative', zIndex: 1, flexWrap: 'wrap' }}>
+        <div className="hero-stats" style={{ display: 'flex', gap: 'clamp(24px,4vw,48px)', marginTop: 40, paddingTop: 20, borderTop: `1px solid ${c.brd}`, position: 'relative', zIndex: 1, flexWrap: 'wrap' }}>
           {[['6+', 'Years in Product'], ['40M+', 'GMV Impact'], ['8K+', 'Daily Users'], ['1M+', 'Records/Month']].map(([v, l]) => (
             <div key={l}>
               <div style={{ fontFamily: `'${F}',serif`, fontSize: 26, color: c.acc, lineHeight: 1.2 }}>{v}</div>
@@ -241,7 +244,7 @@ export default function App() {
       </section>
 
       {/* ─── ABOUT ─── */}
-      <section id="about" ref={aboutRef} style={{ padding: '80px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
+      <section id="about" ref={aboutRef} style={{ padding: '56px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
         <div className="rv">
           <div style={{ fontFamily: `'${M}',monospace`, fontSize: 11, color: c.acc, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />01 — About
@@ -249,7 +252,7 @@ export default function App() {
           <h2 style={{ fontFamily: `'${F}',serif`, fontSize: 'clamp(28px,4vw,48px)', lineHeight: 1.15, letterSpacing: '-0.02em', fontWeight: 400 }}>Data-driven PM who ships.</h2>
           <p style={{ fontSize: 15, color: c.dim, marginTop: 10, maxWidth: 520 }}>From product discovery through delivery — I own outcomes, not just outputs.</p>
         </div>
-        <div className="rv two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 32, marginTop: 36, marginBottom: 44 }}>
+        <div className="rv two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 28, marginTop: 24, marginBottom: 28 }}>
           <p style={{ fontSize: 14, color: c.dim, lineHeight: 1.85 }}>I build AI-driven products that improve personalization and retention. My approach combines <strong style={{ color: c.text }}>deep data analysis</strong> (SQL, Mixpanel, Tableau) with hands-on prototyping and rigorous experimentation — A/B tests with 100K+ users and systems processing 1M+ records monthly. At <strong style={{ color: c.text }}>Vision Group Retail</strong>, I own modules on a platform serving 8K+ daily field users.</p>
           <p style={{ fontSize: 14, color: c.dim, lineHeight: 1.85 }}>At <strong style={{ color: c.text }}>Snapdeal</strong>, I drove personalization impacting 400K users and 40M+ GMV. Certified in <strong style={{ color: c.text }}>AI for Product Management</strong> (Pendo.io, 2025), currently building AI prototypes for real business problems. Drawn to <strong style={{ color: c.text }}>high-growth environments</strong> where product decisions compound at scale.</p>
         </div>
@@ -286,12 +289,12 @@ export default function App() {
       </section>
 
       {/* ─── EXPERIENCE ─── */}
-      <section id="experience" ref={expRef} style={{ padding: '80px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
+      <section id="experience" ref={expRef} style={{ padding: '56px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
         <div className="rv">
           <div style={{ fontFamily: `'${M}',monospace`, fontSize: 11, color: c.acc, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />02 — Experience
           </div>
-          <h2 style={{ fontFamily: `'${F}',serif`, fontSize: 'clamp(28px,4vw,48px)', lineHeight: 1.15, fontWeight: 400, marginBottom: 36 }}>Where I've built.</h2>
+          <h2 style={{ fontFamily: `'${F}',serif`, fontSize: 'clamp(28px,4vw,48px)', lineHeight: 1.15, fontWeight: 400, marginBottom: 20 }}>Where I've built.</h2>
         </div>
         <div className="stg">
           {EXP.map((e, i) => (
@@ -321,13 +324,13 @@ export default function App() {
       </section>
 
       {/* ─── PROJECTS ─── */}
-      <section id="projects" ref={projRef} style={{ padding: '80px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
+      <section id="projects" ref={projRef} style={{ padding: '56px clamp(16px,3vw,48px)', maxWidth: 1100, margin: '0 auto' }}>
         <div className="rv">
           <div style={{ fontFamily: `'${M}',monospace`, fontSize: 11, color: c.acc, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 10 }}>
             <span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />03 — Projects
           </div>
           <h2 style={{ fontFamily: `'${F}',serif`, fontSize: 'clamp(28px,4vw,48px)', lineHeight: 1.15, fontWeight: 400 }}>What I've shipped.</h2>
-          <p style={{ fontSize: 14, color: c.dim, marginTop: 10, maxWidth: 520, marginBottom: 36 }}>Real work, real constraints, real outcomes — each with measurable impact.</p>
+          <p style={{ fontSize: 14, color: c.dim, marginTop: 10, maxWidth: 520, marginBottom: 20 }}>Real work, real constraints, real outcomes — each with measurable impact.</p>
         </div>
         <div className="stg two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
           {PROJ.map((p, i) => (
@@ -354,14 +357,14 @@ export default function App() {
       </section>
 
       {/* ─── AI LAB ─── */}
-      <section id="ai-lab" ref={aiRef} style={{ padding: '80px clamp(16px,3vw,48px)', background: 'linear-gradient(180deg,#0C0B09 0%,rgba(212,168,83,.03) 50%,#0C0B09 100%)' }}>
+      <section id="ai-lab" ref={aiRef} style={{ padding: '56px clamp(16px,3vw,48px)', background: 'linear-gradient(180deg,#0C0B09 0%,rgba(212,168,83,.03) 50%,#0C0B09 100%)' }}>
         <div style={{ maxWidth: 1100, margin: '0 auto' }}>
           <div className="rv">
             <div style={{ fontFamily: `'${M}',monospace`, fontSize: 11, color: c.acc, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: 10, display: 'flex', alignItems: 'center', gap: 10 }}>
               <span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />04 — AI Lab
             </div>
             <h2 style={{ fontFamily: `'${F}',serif`, fontSize: 'clamp(28px,4vw,48px)', lineHeight: 1.15, fontWeight: 400 }}>Building with AI.</h2>
-            <p style={{ fontSize: 14, color: c.dim, marginTop: 10, maxWidth: 520, marginBottom: 36 }}>Side projects exploring how LLMs and computer vision solve real product problems.</p>
+            <p style={{ fontSize: 14, color: c.dim, marginTop: 10, maxWidth: 520, marginBottom: 20 }}>Side projects exploring how LLMs and computer vision solve real product problems.</p>
           </div>
           <div className="stg two-col" style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: 16 }}>
             {AI_P.map((p, i) => (
@@ -389,7 +392,7 @@ export default function App() {
       </section>
 
       {/* ─── CONTACT ─── */}
-      <section id="contact" ref={contactRef} style={{ padding: '80px clamp(16px,3vw,48px) 50px', maxWidth: 1100, margin: '0 auto' }}>
+      <section id="contact" ref={contactRef} style={{ padding: '56px clamp(16px,3vw,48px) 36px', maxWidth: 1100, margin: '0 auto' }}>
         <div className="rv" style={{ textAlign: 'center', maxWidth: 560, margin: '0 auto' }}>
           <div style={{ fontFamily: `'${M}',monospace`, fontSize: 11, color: c.acc, letterSpacing: '0.12em', textTransform: 'uppercase', marginBottom: 14, display: 'flex', alignItems: 'center', justifyContent: 'center', gap: 10 }}>
             <span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />05 — Contact<span style={{ width: 18, height: 1, background: c.acc, display: 'inline-block' }} />
@@ -404,7 +407,7 @@ export default function App() {
             <a href="tel:+918287633257" style={{ padding: '12px 28px', border: `1px solid ${c.brd}`, color: c.text, fontWeight: 500, fontSize: 13, borderRadius: 6, textDecoration: 'none' }}>+91-8287633257</a>
           </div>
         </div>
-        <div className="footer-row" style={{ marginTop: 64, paddingTop: 24, borderTop: `1px solid ${c.brd}`, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
+        <div className="footer-row" style={{ marginTop: 44, paddingTop: 20, borderTop: `1px solid ${c.brd}`, display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 10 }}>
           <span style={{ fontFamily: `'${F}',serif`, fontSize: 16, color: c.dim }}>TC<span style={{ color: c.acc }}>.</span></span>
           <div style={{ display: 'flex', gap: 20 }}>
             <a href="mailto:tushant4902@gmail.com" style={{ fontSize: 11, color: c.dim, fontFamily: `'${M}',monospace`, textDecoration: 'none' }}>Email</a>
