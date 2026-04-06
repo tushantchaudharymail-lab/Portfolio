@@ -215,7 +215,7 @@ export default function App() {
       </nav>
 
       {/* ─── HERO ─── */}
-      <section id="hero" style={{ minHeight: '100vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '80px clamp(16px,3vw,48px) 36px', position: 'relative', overflow: 'hidden' }}>
+      <section id="hero" style={{ minHeight: '20vh', display: 'flex', flexDirection: 'column', justifyContent: 'center', padding: '80px clamp(16px,3vw,48px) 36px', position: 'relative', overflow: 'hidden' }}>
         <div style={{ position: 'absolute', top: 0, right: 0, width: '45%', height: '100%', backgroundImage: `radial-gradient(circle at 1px 1px,${c.brd} 1px,transparent 0)`, backgroundSize: '36px 36px', opacity: .3 }} />
         <div style={{ position: 'absolute', top: '15%', right: '8%', width: 300, height: 300, borderRadius: '50%', background: 'radial-gradient(circle,rgba(212,168,83,.07) 0%,transparent 70%)', filter: 'blur(50px)' }} />
         <div style={{ position: 'relative', zIndex: 1, maxWidth: 840 }}>
