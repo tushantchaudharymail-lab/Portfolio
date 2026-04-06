@@ -105,7 +105,7 @@ const PROJ = [
 
 const AI_P = [
   { emoji: '🔍', title: 'RetailShelf AI', sub: 'Shelf Compliance Checker', desc: 'Upload a shelf photo → AI identifies SKU placement, planogram compliance, and out-of-stock signals.', why: 'Extends my VGRT image quality work into proactive shelf intelligence.', tech: ['Claude Vision API', 'React', 'Product Spec'], status: 'In Progress' },
-  { emoji: '💬', title: 'QueryCraft', sub: 'Natural Language to SQL', desc: 'Business users type plain English and get valid SQL queries + formatted results.', why: 'Combines my deep SQL skills with LLM capabilities — democratizing data access.', tech: ['Claude API', 'SQL', 'React'], status: 'In Progress' },
+  { emoji: '💬', title: 'QueryCraftLab', sub: 'Natural Language → SQL', desc: 'Business users type plain English and get valid SQL queries + formatted results — no SQL knowledge required.', why: 'Combines my deep SQL skills with LLM capabilities — democratizing data access for non-technical teams.', tech: ['Claude API', 'SQL', 'React', 'Vercel'], status: 'Live', url: 'https://querycraftlab.vercel.app/' },
   { emoji: '📲', title: 'NotifyIQ', sub: 'AI Notification Recommender', desc: 'AI suggests copy variants, optimal send times, and target segmentation with confidence scores.', why: 'Extends my notification system work — showing how products can be AI-augmented.', tech: ['Claude API', 'React', 'Structured Outputs'], status: 'Planned' },
   { emoji: '📝', title: 'SpecLint', sub: 'PRD & User Story Reviewer', desc: 'Paste a user story → AI flags missing edge cases, ambiguous criteria, and NFR gaps.', why: 'Codifies rigorous PM craft standards into a reusable tool.', tech: ['Claude API', 'React', 'Prompt Eng.'], status: 'Planned' },
 ]
@@ -371,7 +371,7 @@ export default function App() {
               <div key={i} className="rv ch" style={{ padding: '22px', background: c.card, border: `1px solid ${c.brd}`, borderRadius: 9 }}>
                 <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', marginBottom: 12 }}>
                   <span style={{ fontSize: 26 }}>{p.emoji}</span>
-                  <span style={{ fontFamily: `'${M}',monospace`, fontSize: 9, letterSpacing: '0.08em', padding: '3px 8px', borderRadius: 3, textTransform: 'uppercase', background: p.status === 'In Progress' ? 'rgba(74,222,128,.1)' : 'rgba(212,168,83,.1)', color: p.status === 'In Progress' ? c.grn : c.acc }}>{p.status}</span>
+                  <span style={{ fontFamily: `'${M}',monospace`, fontSize: 9, letterSpacing: '0.08em', padding: '3px 8px', borderRadius: 3, textTransform: 'uppercase', background: p.status === 'Live' ? 'rgba(74,222,128,.15)' : p.status === 'In Progress' ? 'rgba(212,168,83,.1)' : 'rgba(154,147,133,.1)', color: p.status === 'Live' ? c.grn : p.status === 'In Progress' ? c.acc : c.dim, border: p.status === 'Live' ? '1px solid rgba(74,222,128,.3)' : 'none' }}>{p.status === 'Live' ? '⬤ Live' : p.status}</span>
                 </div>
                 <h3 style={{ fontFamily: `'${F}',serif`, fontSize: 18, marginBottom: 2, fontWeight: 400 }}>{p.title}</h3>
                 <div style={{ fontSize: 11, color: c.acc, marginBottom: 12, fontFamily: `'${M}',monospace` }}>{p.sub}</div>
@@ -380,11 +380,17 @@ export default function App() {
                   <div style={{ fontFamily: `'${M}',monospace`, fontSize: 8, color: c.acc, letterSpacing: '0.08em', textTransform: 'uppercase', marginBottom: 3 }}>Why this project</div>
                   <p style={{ fontSize: 11, color: c.text, lineHeight: 1.5 }}>{p.why}</p>
                 </div>
-                <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap' }}>
+                <div style={{ display: 'flex', gap: 5, flexWrap: 'wrap', marginBottom: p.url ? 14 : 0 }}>
                   {p.tech.map((t) => (
                     <span key={t} style={{ fontSize: 9, fontFamily: `'${M}',monospace`, color: c.dim, padding: '2px 7px', background: c.code, borderRadius: 3, border: `1px solid ${c.brd}` }}>{t}</span>
                   ))}
                 </div>
+                {p.url && (
+                  <a href={p.url} target="_blank" rel="noopener noreferrer" style={{ display: 'inline-flex', alignItems: 'center', gap: 6, fontSize: 11, fontFamily: `'${M}',monospace`, color: c.grn, padding: '6px 12px', border: '1px solid rgba(74,222,128,.3)', borderRadius: 5, background: 'rgba(74,222,128,.05)', textDecoration: 'none', transition: 'background .2s' }}
+                    onMouseEnter={e => e.currentTarget.style.background = 'rgba(74,222,128,.12)'}
+                    onMouseLeave={e => e.currentTarget.style.background = 'rgba(74,222,128,.05)'}
+                  >↗ View Live</a>
+                )}
               </div>
             ))}
           </div>
