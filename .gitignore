@@ -37,3 +37,17 @@ pnpm-debug.log*
 # Cache
 .cache/
 .eslintcache
+
+# Source media kept in the project root (not imported by the app).
+# Without these, `git add .` commits ~66 MB permanently into history.
+/*.mp4
+/Gemini_Generated_Image_*.png
+
+# Local knowledge base (working notes, not shipped)
+Obsidian_Portfolio/
+
+# Superseded planning doc, kept locally
+RUNWAY_3D_PLAN.md
+
+# High-res source for src/assets/portrait.webp; the derived asset is committed
+/Portfolio Image.png
