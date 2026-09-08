@@ -37,8 +37,8 @@ import jfDecisions from './docs/jobfinder/DECISIONS.md?raw'
 
 const NAV = ['About', 'Experience', 'Projects', 'AI Lab', 'Writing', 'Contact']
 
-const RESUME_VIEW_URL = 'https://drive.google.com/file/d/1kbcpwYXKm4u2vWdE3JhhQeVOEBGgQmw9/view?usp=sharing'
-const RESUME_DOWNLOAD_URL = 'https://drive.google.com/uc?export=download&id=1kbcpwYXKm4u2vWdE3JhhQeVOEBGgQmw9'
+const RESUME_VIEW_URL = 'https://docs.google.com/document/d/1vd5kddaRJwa67AkSMzy3r4UafkGujuDna0srngf-uxs/view'
+const RESUME_DOWNLOAD_URL = 'https://docs.google.com/document/d/1vd5kddaRJwa67AkSMzy3r4UafkGujuDna0srngf-uxs/export?format=pdf'
 
 const CERTS = [
   { name: 'Product Management', issuer: 'Duke Corporate Education', since: 'Aug 2021', url: 'https://www.dukece.com/' },
